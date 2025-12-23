@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mentoria Dra. Renata Araújo - OAB Penal</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+
+    <div class="app-container">
+        <aside class="sidebar">
+            <div class="logo-area">
+                <h2 class="brand">Renata<span>Araújo</span></h2>
+                <div class="view-badge" id="view-indicator">Visão Aluno</div>
+            </div>
+            
+            <nav class="menu">
+                <p class="menu-label">Navegação Principal</p>
+                <ul id="nav-list"></ul>
+            </nav>
+
+            <div class="sidebar-footer">
+                <div class="profile-card" onclick="toggleProfileMenu()">
+                    <div class="avatar">RA</div>
+                    <div class="profile-info">
+                        <p class="user-name">Dra. Renata Araújo</p>
+                        <p class="user-status">Mentora Principal</p>
+                    </div>
+                </div>
+                <div id="profile-menu" class="profile-menu">
+                    <button onclick="switchView('aluno')">Mudar para Aluno</button>
+                    <button onclick="switchView('admin')">Mudar para Admin</button>
+                    <hr>
+                    <button class="logout">Sair do Sistema</button>
+                </div>
+            </div>
+        </aside>
+
+        <main class="main-wrapper">
+            <header class="top-bar">
+                <h1 id="current-page-title">Dashboard</h1>
+                <div class="top-actions">
+                    <div class="notif-wrapper" onclick="toggleNotif()">
+                        <i data-lucide="bell"></i>
+                        <span class="badge" id="notif-count">3</span>
+                        <div id="notif-panel" class="notif-panel">
+                            <div class="notif-header">Central de Avisos</div>
+                            <div id="notif-items"></div>
+                        </div>
+                    </div>
+                </div>
+            </header>
+
+            <div id="content-area" class="content-area"></div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
